@@ -1,0 +1,20 @@
+{
+ "apps": [
+  {
+   "package": "com.gian.style",
+   "name": "Handy Style",
+   "version": 1,
+   "file": "handy-style-1.apk",
+   "size": 92545,
+   "sha256": "4a33c32eb23d97f5207291247aad141a46757d4cb807094b65e4a268cb65c1ac"
+  },
+  {
+   "package": "com.gian.style.pink",
+   "name": "Pink icons",
+   "version": 2,
+   "file": "pink-icons-2.apk",
+   "size": 60505372,
+   "sha256": "0a1ebeac8926e89575ce12958e7d6d175cf2a2dff1de9349af1d2247fdace6c1"
+  }
+ ]
+}
